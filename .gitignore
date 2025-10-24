@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# VS Code (local e remoto)
+.vscode/
+.vscode-server/
+
+# Vagrant / VMs
+.vagrant/
+*.box
+*.iso
+*.vdi
+*.vmdk
+*.ovf
+*.ova
+
+# Python / Flask
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+instance/
+.env
+*.env
+
+# DB / uploads / logs
+*.db
+*.sqlite*
+uploads/
+logs/
+
+# Node (se existir)
+node_modules/
+
+# IDEs
+.idea/
